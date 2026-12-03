@@ -1,42 +1,8 @@
 <h1 align="center">Hi 👋, I'm Adithya R Kulkarni</h1>
 
-<p align="center"><strong>CSE (AI &amp; ML) at RV College of Engineering, Bengaluru</strong></p>
-<p align="center">
-  <a href="https://about-adithya.netlify.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-7451C9?style=for-the-badge"></a>
-  <a href="https://www.linkedin.com/in/adithya-r-kulkarni"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
-  <a href="https://github.com/Tech-Adii?tab=repositories"><img alt="Repositories" src="https://img.shields.io/badge/All%20repositories-24292F?style=for-the-badge"></a>
-</p>
+I study Computer Science and Engineering (AI & ML) at **RV College of Engineering, Bengaluru**. I started in electronics, building RFID systems and Arduino robots. These days I write software that processes camera data on a laptop, checks claims in AI answers, and simulates how a city responds to a flood.
 
-I started in electronics, building RFID systems and Arduino robots. These days I write software that processes camera data on a laptop, checks claims in AI answers, and lets you pause a CPU scheduler to see exactly why a process had to wait.
-
-<table>
-  <tr>
-    <td width="50%"><a href="https://cpu-scheduling-studio.vercel.app/#studio"><img src="https://raw.githubusercontent.com/Tech-Adii/cpu-scheduling-studio/main/docs/workbench.webp" width="100%" alt="Round Robin execution timeline and ready queue in CPU Scheduling Studio"></a></td>
-    <td width="50%"><a href="https://github.com/Tech-Adii/cineverse"><img src="https://raw.githubusercontent.com/Tech-Adii/cineverse/main/docs/screenshots/seat-selector.png" width="100%" alt="CineVerse seat selector inside a 3D cinema auditorium"></a></td>
-  </tr>
-  <tr>
-    <td><strong>CPU Scheduling Studio</strong><br>Pause at a context switch and watch the ready queue change. <a href="https://cpu-scheduling-studio.vercel.app/#studio">Try the simulator ↗</a></td>
-    <td><strong>CineVerse</strong><br>Explore the auditorium and reserve a seat in 3D or by keyboard. <a href="https://github.com/Tech-Adii/cineverse">Explore the project ↗</a></td>
-  </tr>
-</table>
-
-## 🚀 Featured projects
-
-| Project | What you can do | Explore / tools |
-| --- | --- | --- |
-| [**CPU Scheduling Studio**](https://github.com/Tech-Adii/cpu-scheduling-studio) | Run one workload under six scheduling policies and compare waiting time, response time, and context switches. | [Live simulator](https://cpu-scheduling-studio.vercel.app/#studio) |
-| [**ScreenWell**](https://github.com/Tech-Adii/ScreenWell) | Plan a study session with break reminders and optional posture feedback. Camera processing happens on your device. | [Desktop releases](https://github.com/Tech-Adii/ScreenWell/releases) |
-| [**Parallel World**](https://github.com/Tech-Adii/parallel-world) | Run the same flood or road closure in two versions of a city and compare how routing decisions affect traffic. | Python · NetworkX · SimPy |
-| [**FreshGuard AI**](https://github.com/Tech-Adii/freshguard-ai) | Check time-sensitive claims in AI answers against web sources. Built with Manisha M Kulkarni for the Global AI Hackathon. | FastAPI · Bifrost · Tavily |
-| [**ModelTrace**](https://github.com/Tech-Adii/modeltrace-watermark-demo) | Compare how two image classifiers respond to a learned watermark and inspect the results in an interactive demo. | [Watermark defense dashboard](https://github.com/Tech-Adii/modeltrace-watermark-defense) |
-
-## 🌐 Web applications
-
-| Project | What you can do | Built with |
-| --- | --- | --- |
-| [**CineVerse**](https://github.com/Tech-Adii/cineverse) | Choose a cinema seat in 3D or with a keyboard, reserve it, and try checkout in payment test mode. | Next.js · Three.js · Supabase |
-| [**SwiftBite**](https://github.com/Tech-Adii/swiftbite) | Start a shared office lunch order and follow it through the kitchen and rider views. | Next.js · Supabase · MapLibre |
-| [**Coinfolio**](https://github.com/Tech-Adii/Crypto-Tracker) | Follow crypto prices, replay a chart, and keep a local paper-trade journal. | JavaScript · Binance market data |
+[Portfolio](https://about-adithya.netlify.app) · [LinkedIn](https://www.linkedin.com/in/adithya-r-kulkarni) · [All repositories](https://github.com/Tech-Adii?tab=repositories)
 
 ## 🛠️ Languages and tools
 
@@ -61,6 +27,22 @@ I started in electronics, building RFID systems and Arduino robots. These days I
 ![MediaPipe](https://img.shields.io/badge/MediaPipe-006E72?style=for-the-badge&logo=mediapipe&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00777A?style=for-the-badge&logo=arduino&logoColor=white)
 ![ESP32](https://img.shields.io/badge/ESP32-B32D32?style=for-the-badge&logo=espressif&logoColor=white)
+
+## 🚀 Featured projects
+
+| Project | What you can do | Explore |
+| --- | --- | --- |
+| [**ScreenWell**](https://github.com/Tech-Adii/ScreenWell) | Plan a study session with break reminders and optional posture feedback. Camera processing happens on your device. | [Desktop releases](https://github.com/Tech-Adii/ScreenWell/releases) |
+| [**Parallel World**](https://github.com/Tech-Adii/parallel-world) | Run the same flood or road closure in two versions of a city and compare how routing decisions affect traffic. | Python · NetworkX · SimPy |
+| [**FreshGuard AI**](https://github.com/Tech-Adii/freshguard-ai) | Check time-sensitive claims in AI answers against web sources. Built with Manisha M Kulkarni for the Global AI Hackathon. | FastAPI · Bifrost · Tavily |
+| [**ModelTrace**](https://github.com/Tech-Adii/modeltrace-watermark-demo) | Compare how two image classifiers respond to a learned watermark and inspect the results in an interactive demo. | PyTorch · Streamlit |
+
+## 🌐 Web applications
+
+| Project | What you can do | Built with |
+| --- | --- | --- |
+| [**CineVerse**](https://github.com/Tech-Adii/cineverse) | Choose a cinema seat in 3D or with a keyboard, reserve it, and try checkout in payment test mode. | Next.js · Three.js · Supabase |
+| [**KiranaMitra AI**](https://github.com/Tech-Adii/KIRANA) | Track a small shop’s sales, spot low stock, and review a restock plan that fits a cash budget. | React · FastAPI · SQLite |
 
 ## 🔧 Electronics and robotics
 

@@ -1,50 +1,50 @@
 <h1 align="center">Hi 👋, I'm Adithya R Kulkarni</h1>
 
-I study Computer Science and Engineering (AI & ML) at **RV College of Engineering, Bengaluru**. I started in electronics, building RFID systems and Arduino robots. These days I write software that processes camera data on a laptop, checks claims in AI answers, and simulates how a city responds to a flood.
+<p align="center">
+  <b>AI &amp; ML student · full-stack builder · embedded systems tinkerer</b><br>
+  <sub>CSE (AI &amp; ML) at RV College of Engineering, Bengaluru · class of 2029</sub>
+</p>
 
-[Portfolio](https://about-adithya.netlify.app) · [LinkedIn](https://www.linkedin.com/in/adithya-r-kulkarni) · [All repositories](https://github.com/Tech-Adii?tab=repositories)
+<p align="center">
+  <a href="https://about-adithya.netlify.app"><img src="https://img.shields.io/badge/Portfolio-202124?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/adithya-r-kulkarni"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://github.com/Tech-Adii?tab=repositories"><img src="https://img.shields.io/badge/All%20repositories-24292F?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"></a>
+</p>
 
-## 🛠️ Languages and tools
+## 👨‍💻 About me
 
-### Languages
+I started in electronics, building RFID systems and Arduino robots. These days I write software that:
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-695600?style=for-the-badge&logo=javascript&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+- 🎥 processes camera data on your own laptop, so nothing leaves the device
+- 🔍 checks claims in AI answers against live web sources
+- 🌊 simulates how a city responds to a flood
+- 🛡️ tests how well a watermark holds up against model extraction
 
-### Web and desktop
+I like projects that connect the physical world, data, and a clean interface.
 
-![React](https://img.shields.io/badge/React-176B87?style=for-the-badge&logo=react&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-202124?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-31566A?style=for-the-badge&logo=electron&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-007C70?style=for-the-badge&logo=fastapi&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-064A69?style=for-the-badge&logo=sqlite&logoColor=white)
+## 🛠️ Tech stack
 
-### Machine learning and hardware
-
-![PyTorch](https://img.shields.io/badge/PyTorch-A93620?style=for-the-badge&logo=pytorch&logoColor=white)
-![MediaPipe](https://img.shields.io/badge/MediaPipe-006E72?style=for-the-badge&logo=mediapipe&logoColor=white)
-![Arduino](https://img.shields.io/badge/Arduino-00777A?style=for-the-badge&logo=arduino&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-B32D32?style=for-the-badge&logo=espressif&logoColor=white)
+| | |
+| --- | --- |
+| **Languages** | ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-695600?style=for-the-badge&logo=javascript&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) |
+| **Web and desktop** | ![React](https://img.shields.io/badge/React-176B87?style=for-the-badge&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-202124?style=for-the-badge&logo=nextdotjs&logoColor=white) ![Three.js](https://img.shields.io/badge/Three.js-202124?style=for-the-badge&logo=threedotjs&logoColor=white) ![Electron](https://img.shields.io/badge/Electron-31566A?style=for-the-badge&logo=electron&logoColor=white) |
+| **Backend and data** | ![FastAPI](https://img.shields.io/badge/FastAPI-007C70?style=for-the-badge&logo=fastapi&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1F7A4D?style=for-the-badge&logo=supabase&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-064A69?style=for-the-badge&logo=sqlite&logoColor=white) |
+| **ML and hardware** | ![PyTorch](https://img.shields.io/badge/PyTorch-A93620?style=for-the-badge&logo=pytorch&logoColor=white) ![MediaPipe](https://img.shields.io/badge/MediaPipe-006E72?style=for-the-badge&logo=mediapipe&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-B8322E?style=for-the-badge&logo=streamlit&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00777A?style=for-the-badge&logo=arduino&logoColor=white) ![ESP32](https://img.shields.io/badge/ESP32-B32D32?style=for-the-badge&logo=espressif&logoColor=white) |
 
 ## 🚀 Featured projects
 
-| Project | What you can do | Explore |
+| Project | What it does | Built with |
 | --- | --- | --- |
-| [**ScreenWell**](https://github.com/Tech-Adii/ScreenWell) | Plan a study session with break reminders and optional posture feedback. Camera processing happens on your device. | [Desktop releases](https://github.com/Tech-Adii/ScreenWell/releases) |
+| [**ScreenWell**](https://github.com/Tech-Adii/ScreenWell) · [download](https://github.com/Tech-Adii/ScreenWell/releases) | Plan a study session with break reminders and optional posture feedback. Camera processing happens on your device. | Electron · MediaPipe |
 | [**Parallel World**](https://github.com/Tech-Adii/parallel-world) | Run the same flood or road closure in two versions of a city and compare how routing decisions affect traffic. | Python · NetworkX · SimPy |
 | [**FreshGuard AI**](https://github.com/Tech-Adii/freshguard-ai) | Check time-sensitive claims in AI answers against web sources. Built with Manisha M Kulkarni for the Global AI Hackathon. | FastAPI · Bifrost · Tavily |
 | [**ModelTrace**](https://github.com/Tech-Adii/modeltrace-watermark-demo) | Compare how two image classifiers respond to a learned watermark and inspect the results in an interactive demo. | PyTorch · Streamlit |
-
-## 🌐 Web applications
-
-| Project | What you can do | Built with |
-| --- | --- | --- |
 | [**CineVerse**](https://github.com/Tech-Adii/cineverse) | Choose a cinema seat in 3D or with a keyboard, reserve it, and try checkout in payment test mode. | Next.js · Three.js · Supabase |
-| [**KiranaMitra AI**](https://github.com/Tech-Adii/KIRANA) | Track a small shop’s sales, spot low stock, and review a restock plan that fits a cash budget. | React · FastAPI · SQLite |
+| [**KiranaMitra AI**](https://github.com/Tech-Adii/KIRANA) | Track a small shop's sales, spot low stock, and review a restock plan that fits a cash budget. | React · FastAPI · SQLite |
 
-## 🔧 Electronics and robotics
+<details>
+<summary><b>🔧 Electronics and robotics projects</b> (click to expand)</summary>
+<br>
 
 | Project | How it works |
 | --- | --- |
@@ -54,11 +54,13 @@ I study Computer Science and Engineering (AI & ML) at **RV College of Engineerin
 | [**ESP32 Home Automation**](https://github.com/Tech-Adii/Home-Automation-using-ESP32-Blynk) | A Blynk mobile interface switches two lights and a fan over Wi-Fi. |
 | [**Automatic School Bell**](https://github.com/Tech-Adii/AUTOMATIC-SCHOOL-BELL-PROJECT) | An Arduino Nano runs the school bell schedule on a hand-soldered circuit. |
 
+</details>
+
 ## 🎓 Education and community
 
-- **RV College of Engineering, Bengaluru** · B.E. in CSE (AI & ML), class of 2029.
-- **M.E.S. R.N. Shetty Polytechnic, Sirsi** · Diploma in Electronics and Communication, 9.92 CGPA and department gold medal.
-- **Karnataka DCET State Rank 38.** I also build resources for diploma students exploring engineering colleges. [DCET college directory](https://topenggfordcet.netlify.app)
+- **RV College of Engineering, Bengaluru** · B.E. in CSE (AI & ML), class of 2029
+- **M.E.S. R.N. Shetty Polytechnic, Sirsi** · Diploma in Electronics and Communication, 9.92 CGPA and department gold medal
+- **Karnataka DCET State Rank 38** · I also build resources for diploma students exploring engineering colleges: [DCET college directory](https://topenggfordcet.netlify.app)
 
 ## 📊 GitHub activity
 

@@ -2,7 +2,7 @@
 
 I study Computer Science and Engineering (AI & ML) at **RV College of Engineering, Bengaluru**. I started in electronics, building RFID systems and Arduino robots. These days I build on-device vision tools, ML watermark verification systems, multi-timeline urban simulations, interactive systems visualizers, and real-time full-stack web apps.
 
- [LinkedIn](https://www.linkedin.com/in/adithya-r-kulkarni) · [DCET Directory](https://topenggfordcet.netlify.app) · [All repositories](https://github.com/Tech-Adii?tab=repositories)
+ [LinkedIn](https://www.linkedin.com/in/adithya-r-kulkarni) · · [All repositories](https://github.com/Tech-Adii?tab=repositories)
 
 ## 🛠️ Languages and tools
 
